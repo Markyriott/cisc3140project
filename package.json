@@ -1,0 +1,28 @@
+{
+  "name": "cisc3140project",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"cd client && vite\" \"cd server && nodemon server\"",
+    "start": "cd server && node server",
+    "build": "cd client && vite build"
+  },
+  "dependencies": {
+    "@picocss/pico": "^2.1.1",
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-modal": "^3.16.3",
+    "react-router-dom": "^7.9.4",
+    "serve-favicon": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "vite": "^7.1.10"
+  }
+}
